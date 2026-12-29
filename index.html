@@ -1,0 +1,421 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UPT SDN 65 Gresik | Sekolah Berprestasi</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f8fc;
+    color: #263445;
+    line-height: 1.7;
+}
+
+/* HEADER */
+header {
+    background: #0756a5;
+    color: white;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo h2 {
+    font-size: 22px;
+}
+
+.logo p {
+    font-size: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffdc60;
+}
+
+/* HERO */
+.hero {
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+    color: white;
+    background:
+    linear-gradient(rgba(0,50,110,.78), rgba(0,50,110,.78)),
+    url("https://images.unsplash.com/photo-1509062522246-3755977927d7?w=1600")
+    center/cover;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #ffcb38;
+    color: #12345a;
+    padding: 12px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: white;
+}
+
+/* GENERAL SECTION */
+section {
+    padding: 65px 8%;
+}
+
+.judul {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.judul h2 {
+    color: #0756a5;
+    font-size: 30px;
+}
+
+.judul p {
+    color: #777;
+}
+
+/* PROFIL */
+.profil {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: center;
+}
+
+.profil img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.profil h3 {
+    color: #0756a5;
+    margin-bottom: 12px;
+}
+
+/* VISI MISI */
+.visi-misi {
+    background: #e9f3ff;
+}
+
+.kotak {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #00000010;
+}
+
+/* PROGRAM */
+.program-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.program {
+    background: white;
+    text-align: center;
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #00000010;
+}
+
+.program .ikon {
+    font-size: 40px;
+}
+
+.program h3 {
+    color: #0756a5;
+    margin: 10px 0;
+}
+
+/* GALERI */
+.galeri-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.galeri-list img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* PENDAFTARAN */
+.pendaftaran {
+    background: linear-gradient(120deg, #0756a5, #168de0);
+    text-align: center;
+    color: white;
+}
+
+.pendaftaran h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+/* KONTAK */
+.kontak {
+    text-align: center;
+}
+
+.kontak p {
+    margin: 10px;
+}
+
+/* FOOTER */
+footer {
+    background: #063767;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media(max-width: 768px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        margin-top: 15px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .profil,
+    .program-list,
+    .galeri-list {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="logo">
+
+        <img src="logo - sekolah.webp.png"
+             alt="Logo UPT SDN 65 Gresik"
+             width="75">
+
+        <div>
+            <h2>UPT SDN 65 GRESIK</h2>
+            <p>Membangun Karakter, Mengukir Prestasi Sejak Dini</p>
+        </div>
+
+    </div>
+
+    <nav>
+        <a href="#beranda">Beranda</a>
+        <a href="#profil">Profil</a>
+        <a href="#visimisi">Visi Misi</a>
+        <a href="#program">Program</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#kontak">Kontak</a>
+    </nav>
+</header>
+
+<!-- BERANDA -->
+<div class="hero" id="beranda">
+    <div class="hero-content">
+        <h1>Selamat Datang di UPT SDN 65 Gresik</h1>
+
+        <p>
+            Membangun Karakter, Mengukir Prestasi Sejak Dini.
+            Bersama menciptakan generasi cerdas,
+            kreatif, mandiri, dan berakhlak mulia.
+        </p>
+
+        <a href="#profil" class="btn">Jelajahi Sekolah</a>
+    </div>
+</div>
+
+<!-- PROFIL -->
+<section id="profil">
+    <div class="judul">
+        <h2>Profil Sekolah</h2>
+        <p>Mengenal lebih dekat sekolah kami</p>
+    </div>
+
+    <div class="profil">
+        <img
+        src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=900"
+        alt="Ilustrasi lingkungan sekolah">
+
+        <div>
+            <h3>UPT SDN 65 Gresik</h3>
+
+            <p>
+                UPT SDN 65 Gresik merupakan lembaga pendidikan
+                dasar yang berkomitmen memberikan pendidikan
+                berkualitas bagi peserta didik.
+            </p>
+
+            <p>
+                Kami berupaya menciptakan lingkungan belajar
+                yang aman, nyaman, menyenangkan, dan mendukung
+                perkembangan potensi setiap siswa.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- VISI MISI -->
+<section class="visi-misi" id="visimisi">
+    <div class="judul">
+        <h2>Visi dan Misi</h2>
+        <p>Arah dan tujuan pendidikan sekolah</p>
+    </div>
+
+    <div class="kotak">
+        <h3>Visi Sekolah</h3>
+        <p>
+            Mewujudkan peserta didik yang beriman,
+            berkarakter, berprestasi, kreatif,
+            dan peduli lingkungan.
+        </p>
+
+        <br>
+
+        <h3>Misi Sekolah</h3>
+        <ul>
+            <li>Menanamkan nilai keimanan dan ketakwaan.</li>
+            <li>Membentuk karakter disiplin dan bertanggung jawab.</li>
+            <li>Meningkatkan kualitas pembelajaran.</li>
+            <li>Mengembangkan bakat dan kreativitas siswa.</li>
+            <li>Menciptakan lingkungan sekolah yang bersih dan nyaman.</li>
+        </ul>
+    </div>
+</section>
+
+<!-- PROGRAM -->
+<section id="program">
+    <div class="judul">
+        <h2>Program Unggulan</h2>
+        <p>Kegiatan untuk mengembangkan potensi siswa</p>
+    </div>
+
+    <div class="program-list">
+
+        <div class="program">
+            <div class="ikon">📚</div>
+            <h3>Literasi</h3>
+            <p>Meningkatkan kemampuan membaca dan menulis.</p>
+        </div>
+
+        <div class="program">
+            <div class="ikon">🏆</div>
+            <h3>Prestasi</h3>
+            <p>Mengembangkan bakat dan potensi peserta didik.</p>
+        </div>
+
+        <div class="program">
+            <div class="ikon">🌱</div>
+            <h3>Peduli Lingkungan</h3>
+            <p>Membangun kebiasaan menjaga kebersihan sekolah.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- GALERI -->
+<section id="galeri">
+    <div class="judul">
+        <h2>Galeri Sekolah</h2>
+        <p>Dokumentasi kegiatan sekolah</p>
+    </div>
+
+    <div class="galeri-list">
+        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=700" alt="Kegiatan belajar">
+        <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=700" alt="Kegiatan pendidikan">
+        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=700" alt="Kegiatan siswa">
+    </div>
+</section>
+
+<!-- PENDAFTARAN -->
+<section class="pendaftaran">
+    <h2>Ayo Bergabung Bersama Kami!</h2>
+
+    <p>
+        Mari menjadi bagian dari keluarga besar
+        UPT SDN 65 Gresik.
+    </p>
+
+    <br>
+
+    <a href="#kontak" class="btn">Informasi Pendaftaran</a>
+</section>
+
+<!-- KONTAK -->
+<section id="kontak">
+    <div class="judul">
+        <h2>Hubungi Kami</h2>
+        <p>Informasi dan komunikasi sekolah</p>
+    </div>
+
+    <div class="kontak">
+        <p>📍 Ds. Kambingan RT 01 RW 01, Kec. Cerme, Kab. Gresik</p>
+        <p>📞 082337273756 / 082337273756</p>
+        <p>🏫 UPT SDN 65 Gresik</p>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 UPT SDN 65 Gresik</p>
+    <p>Membangun Karakter, Mengukir Prestasi Sejak Dini</p>
+</footer>
+
+</body>
+</html>
